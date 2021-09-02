@@ -53,4 +53,4 @@
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.8.PNG)
 ### Configure VYOS Firewall VM (480-FW9)
 * Under the Virtual Machines tab, create a new VM. 
-  * Configuration for VM can be found here. 
+  * Configuration for VM can be found [here.](https://github.com/ArtTHEbard/SYS480/wiki/Inventory#480-fw9). 

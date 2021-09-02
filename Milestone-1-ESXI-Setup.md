@@ -12,9 +12,11 @@
 * Select UEFI: Virtual CDROM as the boot device. Hit Enter
 * Once the ESXI Installer is done loading, press Enter and F11 to accept the T&C. 
 * Select the desired disk to install ESXI on, and select ok to overwrite the disk. 
+
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/M1.2.PNG)
 * Provide a secure Root Password. Select F11 to finalize the installation. 
 * Remove the installation media from the "Virtual Media" Tab before rebooting the server. 
+
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/M1.3.PNG)
 ### Configure ESXI and setup Remote Connection
 * Log into ESXI using F2
@@ -23,6 +25,7 @@
 
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/M1.4.PNG)
 * Under the DNS Configuration, select "Use the following..." and verify the DNS info. 
+
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.5.PNG)
 * Rename server and verify DNS suffix is correct. 
 ### ESXI Provisioning.
@@ -31,12 +34,14 @@
 * Create a new store by selecting "New datastore". Click Next. Name the store under pre-existing naming conventions. 
 * Select Full Disk, and VFMS6 for the options. Confirm the disk creation. 
 * Select the new datastore, and use the Browse tool. Next, create a new directory for ISO files. 
+
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.6.PNG)
 ### Uploading ISO Files
 * ISO PAth: \\rackstaion.cyber.local\ISOS\FY21\
 * ISOs pulled:
   * VYOS
   * XUbuntu. 
+
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.7.PNG)
 ### Virtual Networking
 * In the Networking Tab, create a new virtual switch. 
@@ -44,6 +49,7 @@
   * No need for an Uplink
 * Create a new Port Group
   * Connect the new port group to the new virtual switch
+
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.8.PNG)
 ### Configure VYOS Firewall VM (480-FW9)
 * Under the Virtual Machines tab, create a new VM. 

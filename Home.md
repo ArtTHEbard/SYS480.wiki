@@ -16,4 +16,4 @@ ESXI Website: https://super9.cyber.local/
 
 ***
 Network Map
-![](https://github.com/ArtTHEbard/SYS480/blob/main/Copy%20of%20480-Fall21Network-Hermione%20Detail.drawio.pnghttps://github.com/ArtTHEbard/SYS480/blob/main/Copy%20of%20480-Fall21Network-Hermione%20Detail.drawio.png)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/Copy%20of%20480-Fall21Network-Hermione%20Detail.drawio.png)

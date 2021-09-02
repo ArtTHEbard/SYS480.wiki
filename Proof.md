@@ -1,6 +1,7 @@
 # Milestone 1 09/02/2021
 ```
 whoami
+id
 hostname
 ip a
 tracepath -bm 4 champlain.edu

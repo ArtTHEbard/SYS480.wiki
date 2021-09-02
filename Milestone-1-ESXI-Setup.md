@@ -20,4 +20,12 @@
 * Log into ESXI using F2
 * Under the Network Adapters tba, ensure that your connected VNmic is the once selected for configuration.
 * Under the IPv4 Configuration tba, use the SPACE key to select "Set Static IP". Enter your IP info below. 
-* Under the DNS Configuration, 
+![](https://github.com/ArtTHEbard/SYS480/blob/main/M1.4.PNG)
+* Under the DNS Configuration, select "Use the following..." and verify the DNS info. 
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.5.PNG)
+* Rename server and verify DNS suffix is correct. 
+### ESXI Provisioning.
+* Browse to ESXI using https://super9.cyber.local
+* Under the storage tab, rename the datastore for organization.
+* Create a new store by selecting "New datastore". Click Next. Name the store under pre-existing naming conventions. 
+* 

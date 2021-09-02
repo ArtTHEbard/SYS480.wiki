@@ -33,7 +33,7 @@
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.09.PNG)
 * Set default gateway. 
   * `set protocols static route 0.0.0.0/0 next-hop 192.168.3.250`
-  * `set system name-server 192.168.3.4,5`
+  * `set system name-server 192.168.4.4,5`
   * commit and save.
   * The `show protocols` command should yield:
 
@@ -62,7 +62,26 @@
 * Under the Virtual Machines tab, create a new VM. 
   * Configuration settings for VM can be found [here.](https://github.com/ArtTHEbard/SYS480/wiki/Inventory#xubuntu-wan).
   * Initially connect the Network Adapter to VM Network for updates, then switch to 480-WAN
+### Initial Install and Snapshot
 * User creation
   * For the snapshot, create a generic user for this VM
     * Username: champuser
-    * PasswordL champuser
+    * Password: champuser
+* Restart
+* Install any updates and install the following packages:
+  * git
+* Using GIT, clone the following repo:
+  * URL: github.com/gmcyber/480share/
+* Run the file ubuntu-sealer.sh
+  * `chmod +x ubuntu-sealer.sh`
+  * `sudo ./ubuntu-sealer.sh`
+* Once the script runs, power off the VM and take the snapshot
+### Ubuntu Configuration
+* Create a new names user. 
+  * Use the User creation tool and create a new user part of the admin group. 
+  * Log out of champuser and log in as new admin user.  Remove the champuser. 
+* Networking
+  * Set a static IP on the VM, and set the gateway
+  * In the taskbar, select the Network button, and select "Edit Connections"
+  * Edit the settings to match the screenshot below. 
+

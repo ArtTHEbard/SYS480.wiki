@@ -28,4 +28,22 @@
 * Browse to ESXI using https://super9.cyber.local
 * Under the storage tab, rename the datastore for organization.
 * Create a new store by selecting "New datastore". Click Next. Name the store under pre-existing naming conventions. 
-* 
+* Select Full Disk, and VFMS6 for the options. Confirm the disk creation. 
+* Select the new datastore, and use the Browse tool. Next, create a new directory for ISO files. 
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.6.PNG)
+### Uploading ISO Files
+* ISO PAth: \\rackstaion.cyber.local\ISOS\FY21\
+* ISOs pulled:
+  * VYOS
+  * XUbuntu. 
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.7.PNG)
+### Virtual Networking
+* In the Networking Tab, create a new virtual switch. 
+  * Name: 480-Wan
+  * No need for an Uplink
+* Create a new Port Group
+  * Connect the new port group to the new virtual switch
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.8.PNG)
+### Configure VYOS Firewall VM (480-FW9)
+* Under the Virtual Machines tab, create a new VM. 
+  * Configuration for VM can be found here. 

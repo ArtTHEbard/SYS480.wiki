@@ -1,4 +1,4 @@
-### IPMI Connection and ESXI Installation
+## IPMI Connection and ESXI Installation
 * Connect to IPMI using https://super-ipmi9.cyber.local/ . Log in with provided Credentials. 
 * Under the "Virtual Media" tab, enter the mounting information for the VMware Installer file.
   * 480 ISO Info
@@ -54,6 +54,7 @@
 ## Configure VYOS Firewall VM (480-FW9)
 * Under the Virtual Machines tab, create a new VM. 
   * Configuration for VM can be found [here.](https://github.com/ArtTHEbard/SYS480/wiki/Inventory#480-fw9). 
+### Initial Installation
 * Install the VYOS OS onto the VM using the following commands:
   * Username: vyos, Password: vyos
   * `install image`
@@ -66,4 +67,4 @@
   * `poweroff`
 * Take a snapshot of the VM
   * In the VM menu, right-click on the VM and select "Take Snapshot"
-* 
+### Networking configuration

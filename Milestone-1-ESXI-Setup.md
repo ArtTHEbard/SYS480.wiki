@@ -51,20 +51,3 @@
   * Connect the new port group to the new virtual switch
 
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.8.PNG)
-## Configure VYOS Firewall VM (480-FW9)
-* Under the Virtual Machines tab, create a new VM. 
-  * Configuration for VM can be found [here.](https://github.com/ArtTHEbard/SYS480/wiki/Inventory#480-fw9). 
-### Initial Installation
-* Install the VYOS OS onto the VM using the following commands:
-  * Username: vyos, Password: vyos
-  * `install image`
-  * `YES`
-  * `AUTO`
-  * `sda`
-  * `Yes`
-  * Continue using defaults until Admin account creation. Create a strong admin password. 
-* Once the installation is complete, power off the machine: 
-  * `poweroff`
-* Take a snapshot of the VM
-  * In the VM menu, right-click on the VM and select "Take Snapshot"
-### Networking configuration

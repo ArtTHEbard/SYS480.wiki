@@ -6,6 +6,7 @@
     * Path to Image: \ISOS\F21\IMAGENAME
     * samuel.johnson01@cyber
     * Password: My Password
+
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/M1.1.PNG)
 * One the ISO is mounted, power cycle the server and enter the Boot menu using the HTML5 Remote control option under the "Remote control tab"
 * Select UEFI: Virtual CDROM as the boot device. Hit Enter
@@ -15,5 +16,8 @@
 * Provide a secure Root Password. Select F11 to finalize the installation. 
 * Remove the installation media from the "Virtual Media" Tab before rebooting the server. 
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/M1.3.PNG)
-### Configure ESXI for Remote Connection
-* 
+### Configure ESXI and setup Remote Connection
+* Log into ESXI using F2
+* Under the Network Adapters tba, ensure that your connected VNmic is the once selected for configuration.
+* Under the IPv4 Configuration tba, use the SPACE key to select "Set Static IP". Enter your IP info below. 
+* Under the DNS Configuration, 

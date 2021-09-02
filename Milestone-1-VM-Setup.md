@@ -1,4 +1,4 @@
-## Configure VYOS Firewall VM (480-FW9)
+## Configure VYOS Firewall VM (480-FW9) 09/02/2021
 * Under the Virtual Machines tab, create a new VM. 
   * Configuration settings for VM can be found [here.](https://github.com/ArtTHEbard/SYS480/wiki/Inventory#480-fw9). 
 ### Initial Installation
@@ -73,7 +73,7 @@ save
 
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.12.PNG)
 
-## Configure XUbuntu VM
+## Configure XUbuntu VM 09/02/2021
 * Under the Virtual Machines tab, create a new VM. 
   * Configuration settings for VM can be found [here.](https://github.com/ArtTHEbard/SYS480/wiki/Inventory#xubuntu-wan).
   * Initially connect the Network Adapter to VM Network for updates, then switch to 480-WAN

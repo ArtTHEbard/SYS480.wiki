@@ -7,3 +7,4 @@ ip a
 tracepath -bm 4 champlain.edu
 ```
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.prrof.PNG)
+![](https://drive.google.com/file/d/1YlAKOWiJu3EyiopgEYky3gSIFjSo9ssg/view?usp=sharing)

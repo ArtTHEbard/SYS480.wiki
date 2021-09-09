@@ -1,4 +1,5 @@
 # Milestone 1 09/02/2021
+The following commands were used to fulfil the proof requirements. 
 ```
 whoami
 id

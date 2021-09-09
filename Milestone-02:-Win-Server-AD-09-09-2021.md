@@ -6,6 +6,7 @@
 ## Server Services Configuration
 Perform the rest of the configuration remotely from Xubuntu-wan
 * Log in to DC1 using SSH. Use the deployer account created earlier.
+***
 ### ADDS
 ```
 Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools
@@ -16,6 +17,7 @@ Install-ADDSForest -DomainName final.local
 * Restart the Machine
 * Test Domain Install with `Get-ADDomain`
   * Expected result:
+***
 ### Domain Admin Account
 * Create a domain admin user to replace the local deplorer account in the configuration process. 
 ```
@@ -27,6 +29,7 @@ Add-ADGroupMember -Identity "Domain ADmins" -Members [Username]
 Get-ADGroupMember -Identity "Domain Admins"
 ```
 * Switch to this account for the rest of the configuration. 
+***
 ### DNS
 ```
 Install-WindowsFeature DNS -IncludeManagementTools
@@ -48,11 +51,13 @@ Add-DnsServerResourceRecordA -Name "vcenter" -ZoneName "sjohnson.local" -AllowUp
 ```
 Add-DnsServerResourceRecordPtr -Name "vcenter" -ZoneName "4.17.0.10.in-addr.arpa" -AllowUpdateAny -AgeRecord -PtrDomainName "vcenter.sjohnson.local"
 ```
+***
 ### Enable Remote Desktop
 ```
 Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -name "fDenyTSConnections" -value 0
 Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
 ```
+***
 ### DHCP
 ```
 Install-WindowsFeature DHCP -IncludeManagementTools

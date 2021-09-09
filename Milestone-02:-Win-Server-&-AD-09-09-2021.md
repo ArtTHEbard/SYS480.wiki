@@ -5,4 +5,9 @@
   * Windows Server 2019 Standard (Desktop Exp)
   * Install Windows Only
   * Drive 0
-* w
+* Once the Admin password screen is reached, use CTL+SHIFT+F3 to access the SysPrep mode. This will boot into Audit mode
+* Open a Admin Powershell screen. Use `sconfig` to access the advanced configuration menu. 
+  * Ensure that Remote Management is Enabled. 
+  * Switch Updates to Manual
+  * Install all updates available.
+  * Use EST for time. 

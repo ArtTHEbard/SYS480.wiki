@@ -76,3 +76,8 @@ Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain sjohnson.local -DnsSer
 ```
 Add-DhcpServerInDC -DnsName corp.momco.com -IpAddress 192.168.64.2
 ```
+***
+### Testing DNS
+* In order to get DNS to work on Xubuntu, do the following:
+  * In the IPv4 settings, change the DNS IP to DC1 and the search domain to sjohnson.local
+  * in the CLI, issue the command `systemd-resolve --flush-caches`

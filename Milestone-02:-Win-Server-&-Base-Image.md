@@ -45,4 +45,8 @@ wget http://raw.githubusercontent.com/gmcyber/4809share/master/unattend.xml -Out
 ```
 C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml
 ```
-* If the following error is encountered, restart and try the command again. 
+* If the following error is encountered, restart and try the command again:
+
+* If SYSprep was successful, the following window will appear and the box will soon power off:
+
+* Remove the datastore ISO in ESXI, and take a snapshot Base image. 

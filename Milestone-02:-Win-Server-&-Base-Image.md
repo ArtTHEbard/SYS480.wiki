@@ -1,5 +1,5 @@
 ## Create Win Server Base Image
-* Create a new VM. Config found here. 
+* Create a new VM. Config found [here.](https://github.com/ArtTHEbard/SYS480/wiki/Inventory#server19-gui). 
 * Spin up VM, and select desired configuration options:
   * Default Language
   * Windows Server 2019 Standard (Desktop Exp)

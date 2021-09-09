@@ -2,5 +2,5 @@
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/480-FW9-config.PNG)
 # XUbuntu-WAN
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/480-xubutu-wan.PNG)
-# Server19-gui
+# Server19-gui (DC1 before network change)
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/m2.1.PNG)

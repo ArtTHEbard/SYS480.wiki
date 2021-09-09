@@ -36,7 +36,7 @@ Install-WindowsFeature DNS -IncludeManagementTools
 ```
 * Configure DNS zones and forwarder:
 ```
-Add-DnsServerPrimaryZone -NetworkID 10.0.17.4/24 -ZoneFile “10.0.17.4.in-addr.arpa.dns”
+Add-DnsServerPrimaryZone -NetworkID 10.0.17.0/24 -ZoneFile “17.0.10.in-addr.arpa.dns”
 Add-DnsServerForwarder -IPAddress 8.8.8.8 -PassThru
 ```
 * Test DNS Server

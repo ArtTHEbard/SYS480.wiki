@@ -49,7 +49,7 @@ Add-DnsServerResourceRecordA -Name "vcenter" -ZoneName "sjohnson.local" -AllowUp
 ```
 * Add DNS PTR Records:
 ```
-Add-DnsServerResourceRecordPtr -Name "vcenter" -ZoneName "4.17.0.10.in-addr.arpa" -AllowUpdateAny -AgeRecord -PtrDomainName "vcenter.sjohnson.local"
+Add-DnsServerResourceRecordPtr -Name "vcenter" -ZoneName "17.0.10.in-addr.arpa" -AllowUpdateAny -AgeRecord -PtrDomainName "vcenter.sjohnson.local"
 ```
 ***
 ### Enable Remote Desktop

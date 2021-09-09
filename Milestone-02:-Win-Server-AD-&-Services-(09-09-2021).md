@@ -81,3 +81,9 @@ Add-DhcpServerInDC -DnsName corp.momco.com -IpAddress 192.168.64.2
 * In order to get DNS to work on Xubuntu, do the following:
   * In the IPv4 settings, change the DNS IP to DC1 and the search domain to sjohnson.local
   * in the CLI, issue the command `systemd-resolve --flush-caches`
+* Remote to Windows
+  * Install Remmina: `sudo apt install remmina`
+  * Open Remmina and create a new connection:
+    * server: dc1-sjohnson
+    * Username: sjohnson-adm
+    * Domain: sjohnson.local

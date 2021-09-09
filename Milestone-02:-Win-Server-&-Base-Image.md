@@ -1,5 +1,5 @@
 ## Create Win Server Base Image
-* Create a new VM. Config found [here.](https://github.com/ArtTHEbard/SYS480/wiki/Inventory#server19-gui). 
+* Create a new VM. Config found [here.](https://github.com/ArtTHEbard/SYS480/wiki/Inventory#server19-gui)
 * Spin up VM, and select desired configuration options:
   * Default Language
   * Windows Server 2019 Standard (Desktop Exp)
@@ -10,11 +10,15 @@
   * Ensure that Remote Management is Enabled. 
   * Switch Updates to Manual
   * Install all updates available.
+
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m2.02.PNG)
   * Use EST for time. 
 ### Install VMWare Tools
   * In ESXI, rclick on the server VM, select "Guest OS", and "Install VMware Tools"
   * In the VM, navigate to the VMWare tools DVD Drive, and run "setup64.exe"
   * Use the wizard to install the tools. 
+
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m2.03.PNG)
 ### Create a deplorer user
 ```
 $Password = Read-Host -AsSecureString
@@ -24,6 +28,8 @@ $Password = Read-Host -AsSecureString
 New-LocalUser "NEW_ACCOUNT_NAME" -Password $Password -FullName "USER_FULL_NAME" -Description "DESCRIPTION"
 Add-LocalGroupMember -Group "Administrators" -Member "deployer"
 ```
+
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m2.04.PNG)
 ### Install SSH services.
 ```
 Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
@@ -46,7 +52,7 @@ wget http://raw.githubusercontent.com/gmcyber/4809share/master/unattend.xml -Out
 C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml
 ```
 * If the following error is encountered, restart and try the command again:
-
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m2.05.PNG)
 * If SYSprep was successful, the following window will appear and the box will soon power off:
-
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m2.06.PNG)
 * Remove the datastore ISO in ESXI, and take a snapshot Base image. 

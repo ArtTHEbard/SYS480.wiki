@@ -26,6 +26,7 @@ Add-ADGroupMember -Identity "Domain ADmins" -Members [Username]
 ```
 Get-ADGroupMember -Identity "Domain Admins"
 ```
+* Switch to this account for the rest of the configuration. 
 ### DNS
 ```
 Install-WindowsFeature DNS -IncludeManagementTools
@@ -35,7 +36,7 @@ Install-WindowsFeature DNS -IncludeManagementTools
 Add-DnsServerPrimaryZone -NetworkID 10.0.17.4/24 -ZoneFile “10.0.17.4.in-addr.arpa.dns”
 Add-DnsServerForwarder -IPAddress 8.8.8.8 -PassThru
 ```
-* Test DNS ServerL
+* Test DNS Server
 ```
 Test-DnsServer -IPAddress 10.0.17.3 -ZoneName "sjohnson.local"
 ```
@@ -51,6 +52,7 @@ Add-DnsServerResourceRecordPtr -Name "vcenter" -ZoneName "4.17.0.10.in-addr.arpa
 ```
 Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -name "fDenyTSConnections" -value 0
 Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
+```
 ### DHCP
 ```
 Install-WindowsFeature DHCP -IncludeManagementTools

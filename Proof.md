@@ -10,7 +10,7 @@ The following commands were used to fulfil the proof requirements.
 
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.prrof.PNG)
 [Proof Video](https://drive.google.com/file/d/1YlAKOWiJu3EyiopgEYky3gSIFjSo9ssg/view?usp=sharing)
-# Milestone 2
+# Milestone 2 09/12/2021
 The following commands were used to fulfil the proof requirements. 
 | Command | Reason |
 |----|----|
@@ -25,3 +25,5 @@ The following commands were used to fulfil the proof requirements.
 | Get-DnsServerResourceRecord -ZoneName 17.0.10.in-addr.arpa -RRType PTR , Format-Table | DNS Reverse | 
 | Get-DHCPServerv4Scope | Check DHCP |
 | Remmina -> Dc1 | Check Remmina Install |
+
+[Proof Video](https://drive.google.com/file/d/1VC6jdbZUboU8HtXq8EbF3SjW4NDbUFwz/view?usp=sharing)

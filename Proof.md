@@ -1,13 +1,27 @@
 # Milestone 1 09/02/2021
 The following commands were used to fulfil the proof requirements. 
-```
-whoami
-id
-hostname
-ip a
-tracepath -bm 4 champlain.edu
-```
+| Command | Reason |
+|----|-----|
+|`whoami`| Prove existence of named admin account |
+| `id` | Prove account is part of admin group |
+|` hostname` | Prove xubuntu was renamed | 
+| `ip a` | Prove xubuntu is on 480-WAN |
+|` tracepath -bm 4 champlain.edu `| Prove the VM routing uses the VYOS Router |
+
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.prrof.PNG)
 [Proof Video](https://drive.google.com/file/d/1YlAKOWiJu3EyiopgEYky3gSIFjSo9ssg/view?usp=sharing)
 # Milestone 2
-# Milestone 3
+The following commands were used to fulfil the proof requirements. 
+| Command | Reason |
+|----|----|
+| ip addr | DNS Client Check |
+| nslookup | DNS Client Check |
+| ping -c 1 vyos | DNS Client Check |
+| nslookup 10.0.17.3 | DNS Client Check |
+| nslookup dc1 | DNS Client Check |
+| ssh sjohnson-adm@sjohnson@dc1 | SSH Domain Login |
+| whoami | Powershell checks on DC1 |
+| Get-DnsServerResourceRecord -ZoneName sjohnson.local -RRType A , Format-Table | DNS Forward |
+| Get-DnsServerResourceRecord -ZoneName 17.0.10.in-addr.arpa -RRType PTR , Format-Table | DNS Reverse | 
+| Get-DHCPServerv4Scope | Check DHCP |
+| Remmina -> Dc1 | Check Remmina Install |

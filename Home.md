@@ -19,4 +19,4 @@ dc1 | 480-WAN | 10.0.17.4 |  [dc1](https://github.com/ArtTHEbard/SYS480/wiki/Inv
 ***
 Network Map
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/Copy%20of%20480-Fall21Network-Hermione%20Detail.drawio.png)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/Copy%20of%20480-Fall21Network-Class.drawio.png)

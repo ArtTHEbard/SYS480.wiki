@@ -4,3 +4,5 @@
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/480-xubutu-wan.PNG)
 # Server19-gui (DC1 before network change)
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/m2.1.PNG)
+# vCenter
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m3.04.PNG)

@@ -45,8 +45,12 @@
 ### vCenter Configuration
 * Navigate to the provided getting started page.
 * Log in using the created administrator account. 
+
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m3.05.PNG)
 * Create a new datacenter. Call it sjohnson.local
 * Create new Host.
   * Enter root account details for the esxi
   * Accept defaults and create. 
 * All of our VMs now should be visible. 
+
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m3.06.PNG)

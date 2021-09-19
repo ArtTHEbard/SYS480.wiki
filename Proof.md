@@ -30,3 +30,6 @@ The following commands were used to fulfil the proof requirements.
 
 # Milestone 3 09/19/2021
 Proof the existence of my network VMS running in my new Vsphere and logged into a vsphere admin account. 
+
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m3.proof.PNG)
+[Proof Video](https://drive.google.com/file/d/1sNpsztaDENyq4XpcIP0CWhTUwdaGcXC_/view?usp=sharing)

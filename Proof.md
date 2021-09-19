@@ -27,3 +27,6 @@ The following commands were used to fulfil the proof requirements.
 | Remmina -> Dc1 | Check Remmina Install |
 
 [Proof Video](https://drive.google.com/file/d/1VC6jdbZUboU8HtXq8EbF3SjW4NDbUFwz/view?usp=sharing)
+
+# Milestone 3 09/19/2021
+Proof the existence of my network VMS running in my new Vsphere and logged into a vsphere admin account. 

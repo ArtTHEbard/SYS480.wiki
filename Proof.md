@@ -43,3 +43,5 @@ Commands used to create and configure Fog can be found [here.](https://github.co
 
 Proof showing Fog receiving a DHCP IP address.
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/m4.proof2.PNG)
+
+[Proof Video](https://drive.google.com/file/d/1SZw-MYY3zYHnCusLlhxDJ0sqP_nq6E4h/view?usp=sharing)

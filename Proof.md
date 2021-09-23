@@ -38,6 +38,8 @@ Proof the existence of my network VMS running in my new Vsphere and logged into 
 Proof that VSphere is logged in using a Domain Admin account.
 
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/m4.proof3.PNG)
+
 Commands used to create and configure Fog can be found [here.](https://github.com/ArtTHEbard/SYS480/wiki/Milestone-04:-PowerCLI-&-Linked-Clones-(09-23-2021)#create-fog-service)
+
 Proof showing Fog receiving a DHCP IP address.
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/m4.proof2.PNG)

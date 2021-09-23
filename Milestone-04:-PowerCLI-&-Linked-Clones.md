@@ -27,7 +27,7 @@ Enter Admin Account and Password
 * In the VM/Template tab, create a new VM/Template folder called "Base VMs"
 * Drag the CentOS VM into it. 
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m4.10.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m4.11.PNG)
 ### Create Fog Service
 * The following commands are used in PowerCLi to create the FOG service:
 * Establish Variables:

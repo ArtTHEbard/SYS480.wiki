@@ -6,3 +6,5 @@
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/m2.1.PNG)
 # vCenter
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/m3.04.PNG)
+# CentOS-base
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m4.03.PNG)

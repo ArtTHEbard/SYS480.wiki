@@ -39,4 +39,4 @@
   * Select OK. 
   * The license will now appear in the License list. 
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m4.05)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m4.05.PNG)

@@ -17,7 +17,8 @@
 ### VCenter installer
 * Select `Install` and accept the terms.
 * For ESXI Host, input the super hostname, or IP, assigned to you. 
-  * NOTE: For some reason, the FQDN for super9 did not work, but the IP did. 
+  * NOTE: For some reason, the FQDN for super9 did not work, but the IP did. SOLUTION: In DC1 DNS, under forwarders, ensure that the Champlain DNS is higher priority that Google DNS.
+
 * Enter username and password. 
 * Rename the VM Name, and set a root password. 
 * Stay with Tiny deployment, with Default storage size. 

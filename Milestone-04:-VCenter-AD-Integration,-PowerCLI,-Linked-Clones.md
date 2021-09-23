@@ -23,3 +23,13 @@
   * Select the local domain as the Identity source
   * Select Domain Admins as the Group option. 
 * Log out, and Log in as the named admin user. 
+* ERROR NOTE: Is a SSO error appears, ensure that DNS entries for DC1 are correct and try again. 
+
+### Licensing Devices
+* VCenter
+  * Right-click on vcenter.sjohnson.local in the Hosts menu, and Select Assign License. 
+  * Select new License, and enter the License key. 
+  * Select OK. 
+  * The license will now appear in the License list. 
+* VSphere
+  * 

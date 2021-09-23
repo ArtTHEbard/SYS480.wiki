@@ -1,0 +1,21 @@
+## VCenter Active Directory Integration
+### Join VCenter to Domain
+* Under the Menu -> Administration -> Single Sign On, select Configuration. 
+* Under the Active Directory Domain tab, select "Join Domain"
+  * Enter domain information:
+    * Domain: sjohnson.local
+    * Username: admin user
+    * Password: password
+* Reboot VCenter to apply changes
+
+### Link AD Group to Roles in VCenter
+* Access Menu -> Administration -> SSO -> Configuration
+  * Under the Identity Source tab, select Add Identity Source
+  * The domain info should be populated already. Select add. 
+  * Check the bubble and select "Set as Default".
+* Access Menu -> Administration -> SSO -> Users and Groups.
+  * Select the Groups tab, and find the "Administrator" group. 
+  * Add a member to this group. 
+  * Select the local domain as the Identity source
+  * Select Domain Admins as the Group option. 
+* Log out, and Log in as the named admin user. 

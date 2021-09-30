@@ -27,7 +27,7 @@
 * Mount partition to directory
   * Create directory /images under root.
   * edit the file `/etc/fstab`
-    * Add the line `/dev/sdb1(TAB)/root/images(TAB)ext4(TAB)default(TAB)0 0
+    * Add the line `/dev/sdb1(TAB)/images(TAB)ext4(TAB)default(TAB)0 0
   * mount -a
   * /images should now have a "Lost+Found" Folder
 

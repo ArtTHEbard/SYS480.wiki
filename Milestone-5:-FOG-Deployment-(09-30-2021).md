@@ -1,0 +1,50 @@
+## Pre-Requisites 
+### DC1
+* Create Option 066 Rules in DHCP. 
+  * In the DHCP manager -> IPv4 -> Scope -> Scope Options, right-click and select "Configure Options"
+  * Select options 66 and 67, and fill in the value information according to the FOG installation screen, noted earlier. 
+
+## Creating a Deployable Clone
+### Use PowerCLI on XUbuntu to create Base Clone
+* Commands used:
+```
+$vserver="vcenter.sjohnson.local"
+Connect-VIServer($vserver)
+(LOG IN)
+Y
+$vm=Get-VM -Name xubuntu-wan
+$snapshot = Get-Snapshot -VM $vm -Name "Base"
+$vmhost = Get-VMHost -Name "super9.cyber.local"
+$ds = Get-Datastore -Name datastore2-super9
+$linkedname = "{0}.linked" -f $vm.name
+$linkedvm= New-Vm -LinkedClone -Name $linkedname -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
+$newvm = New-VM -Name "xubuntu-20.04-base -VM $linkedvm -VMHost $vmhost -Datastore $ds
+```
+* Once the New VM is created, take a snapshot of it.
+  * `$newvm | new-snapshot -Name "Base"`
+* Delete the old Linked VM:
+  * `$linkedvm | Remove-VM`
+### Create New Linked Clone
+* Use commands found [here](https://github.com/ArtTHEbard/SYS480/wiki/Milestone-04:-PowerCLI-&-Linked-Clones-(09-23-2021)#linked-clones) to create a Linked clone of the new xubuntu-base image. PUT IT ON YOUR 480 WAN NETWORK. 
+* Once the capture target is created, Edit Settings -> Vm Options
+  * Under Boot options, ensure BIOS is selected, and check Force BIOS Setup.
+## FOG Web Interface Image Registry
+* Log into the FOG Web interface. 
+* Select the Images Tab.
+### Create New Image
+* Select Create New Image
+  * Set its name, OS, and select "Multiple Partition Image- Single Disk (Non Resizable)" for Image type
+### Register VM as Target
+  * Boot the Capture Target VM
+  * Move to the BIOS Boot Tab. Select Network Boot. 
+  * F10 to save and reboot. 
+  * As the device boots to the PXE Menu, Select Quick Registration and Inventory.
+  * After the Process is complete, Power off the Target.
+### Create Capture Task
+* Under the Hosts Tab, select the Capture button for the newly registered host. 
+* Select the correct image from the Image dropdown menu. 
+* Under the Tasks Tab, select Active Tasks. Ensure that the Capture task is listed. 
+
+### Capture Image
+* Power on the Capture VM
+* 

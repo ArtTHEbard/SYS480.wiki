@@ -8,3 +8,7 @@
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/m3.04.PNG)
 # CentOS-base
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/m4.03.PNG)
+#Centos-deploy
+![](https://github.com/ArtTHEbard/SYS480/blob/main/centos-deploy-configPNG)
+#xubuntu-deploy
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.17.PNG)

@@ -47,4 +47,15 @@ $newvm = New-VM -Name "xubuntu-20.04-base -VM $linkedvm -VMHost $vmhost -Datasto
 
 ### Capture Image
 * Power on the Capture VM
+* Allow the PXIE boot to commence, FOG will capture the image. 
+* Allow the process to complete. The image should now take a good amount of space on the FOG server. 
+
+### Deploy Image
+* Configure a new VM to deploy the image to. 
+  * New VM Config here. 
+* Enter BIOS, and move network boot to top priority. 
+* When FOG loads during boot, select "Deploy Image".
+  * Log in as Fog user
+* Allow for the deployment to finish. 
+* Boot the new device. 
 * 

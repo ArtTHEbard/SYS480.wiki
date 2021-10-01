@@ -74,5 +74,7 @@ $newvm = New-VM -Name "xubuntu-20.04-base -VM $linkedvm -VMHost $vmhost -Datasto
 
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.18.PNG)
 * Allow for the deployment to finish. 
+
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.proof.PNG)
 * Boot the new device. 
 * The configured Image will now be deployed. 

@@ -24,38 +24,55 @@ $newvm = New-VM -Name "xubuntu-20.04-base -VM $linkedvm -VMHost $vmhost -Datasto
   * `$newvm | new-snapshot -Name "Base"`
 * Delete the old Linked VM:
   * `$linkedvm | Remove-VM`
+
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.09.PNG)
 ### Create New Linked Clone
 * Use commands found [here](https://github.com/ArtTHEbard/SYS480/wiki/Milestone-04:-PowerCLI-&-Linked-Clones-(09-23-2021)#linked-clones) to create a Linked clone of the new xubuntu-base image. PUT IT ON YOUR 480 WAN NETWORK. 
 * Once the capture target is created, Edit Settings -> Vm Options
   * Under Boot options, ensure BIOS is selected, and check Force BIOS Setup.
+
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.10.PNG)
 ## FOG Web Interface Image Registry
 * Log into the FOG Web interface. 
 * Select the Images Tab.
 ### Create New Image
 * Select Create New Image
   * Set its name, OS, and select "Multiple Partition Image- Single Disk (Non Resizable)" for Image type
+
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.11.PNG)
 ### Register VM as Target
   * Boot the Capture Target VM
   * Move to the BIOS Boot Tab. Select Network Boot. 
   * F10 to save and reboot. 
   * As the device boots to the PXE Menu, Select Quick Registration and Inventory.
+
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.12.PNG)
   * After the Process is complete, Power off the Target.
 ### Create Capture Task
 * Under the Hosts Tab, select the Capture button for the newly registered host. 
+
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.13.PNG)
 * Select the correct image from the Image dropdown menu. 
 * Under the Tasks Tab, select Active Tasks. Ensure that the Capture task is listed. 
 
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.14.PNG)
 ### Capture Image
 * Power on the Capture VM
 * Allow the PXIE boot to commence, FOG will capture the image. 
+
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.15.PNG)
 * Allow the process to complete. The image should now take a good amount of space on the FOG server. 
 
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.16.PNG)
 ### Deploy Image
 * Configure a new VM to deploy the image to. 
   * New VM Config here. 
 * Enter BIOS, and move network boot to top priority. 
 * When FOG loads during boot, select "Deploy Image".
   * Log in as Fog user
+* Choose image to deploy
+
+![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.18.PNG)
 * Allow for the deployment to finish. 
 * Boot the new device. 
-* 
+* The configured Image will now be deployed. 

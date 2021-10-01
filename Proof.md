@@ -54,3 +54,4 @@ Proof showing Images populated from captures in FOG:
 Proof showing Image deployment:
 
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.proof.PNG)
+[Proof Video](https://drive.google.com/file/d/11yufNiVl4ekfT2oA6kjhKZHIUmckjhys/view?usp=sharing)

@@ -8,7 +8,7 @@ The following commands were used to fulfil the proof requirements.
 | `ip a` | Prove xubuntu is on 480-WAN |
 |` tracepath -bm 4 champlain.edu `| Prove the VM routing uses the VYOS Router |
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.prrof.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m1.prrof.PNG)
 [Proof Video](https://drive.google.com/file/d/1YlAKOWiJu3EyiopgEYky3gSIFjSo9ssg/view?usp=sharing)
 # Milestone 2 09/12/2021
 The following commands were used to fulfil the proof requirements. 
@@ -31,28 +31,28 @@ The following commands were used to fulfil the proof requirements.
 # Milestone 3 09/19/2021
 Proof the existence of my network VMS running in my new Vsphere and logged into a vsphere admin account. 
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m3.proof.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m3.proof.PNG)
 [Proof Video](https://drive.google.com/file/d/1sNpsztaDENyq4XpcIP0CWhTUwdaGcXC_/view?usp=sharing)
 
 # Milestone 4 09/23/2021
 Proof that VSphere is logged in using a Domain Admin account.
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m4.proof3.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m4.proof3.PNG)
 
 Commands used to create and configure Fog can be found [here.](https://github.com/ArtTHEbard/SYS480/wiki/Milestone-04:-PowerCLI-&-Linked-Clones-(09-23-2021)#create-fog-service)
 
 Proof showing Fog receiving a DHCP IP address.
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m4.proof2.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m4.proof2.PNG)
 
 [Proof Video](https://drive.google.com/file/d/1SZw-MYY3zYHnCusLlhxDJ0sqP_nq6E4h/view?usp=sharing)
 
 # Milestone 5 10/1/2021
 Proof showing the FOG Dashboard:
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.proof2.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m5.proof2.PNG)
 Proof showing Images populated from captures in FOG:
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.16.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m5.16.PNG)
 Proof showing Image deployment:
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.proof.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m5.proof.PNG)
 
 [Proof Video](https://drive.google.com/file/d/11yufNiVl4ekfT2oA6kjhKZHIUmckjhys/view?usp=sharing)

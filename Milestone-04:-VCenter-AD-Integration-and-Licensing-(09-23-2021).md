@@ -7,7 +7,7 @@
     * Username: admin user
     * Password: password
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m4.01.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m4.01.PNG)
 * Reboot VCenter to apply changes
 
 ### Link AD Group to Roles in VCenter
@@ -16,7 +16,7 @@
   * The domain info should be populated already. Select add. 
   * Check the bubble and select "Set as Default".
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m4.02.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m4.02.PNG)
 * Access Menu -> Administration -> SSO -> Users and Groups.
   * Select the Groups tab, and find the "Administrator" group. 
   * Add a member to this group. 
@@ -32,11 +32,11 @@
   * Select OK. 
   * The license will now appear in the License list. 
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/Capture.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/Capture.PNG)
 * VSphere
   * Right-click on super9.cyber.local in the Hosts menu, and Select assign License. 
   * Select new License, and enter the License key. 
   * Select OK. 
   * The license will now appear in the License list. 
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m4.05.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m4.05.PNG)

@@ -2,7 +2,7 @@
 ### Add Pointers to DC1 for FOG
 * Guide in [here.](https://github.com/ArtTHEbard/SYS480/wiki/Milestone-02:-Win-Server-AD-&-Services-(09-09-2021)#dns)
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.01.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m5.01.PNG)
 ## Fog Configuration
 ### VM Config
 * Assign IP to 10.0.17.5
@@ -13,7 +13,7 @@
 * Verify second disk exists:
   * `fdisk -l`
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.02.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m5.02.PNG)
 * Create new partition
   * `fdisk /dev/sdb
   * n (New Partition)
@@ -21,7 +21,7 @@
   * w (Write Partition)
   * `fdisk -l` should now show new partition
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.03.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m5.03.PNG)
 * Format new partition
   * `mkfs.ext4 /dev/sdb1`
 * Mount partition to directory
@@ -31,12 +31,12 @@
   * mount -a
   * /images should now have a "Lost+Found" Folder
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.04.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m5.04.PNG)
 ### Configure FOG
 * As unprivileged user
   * Install git
   * `git clone https://github.com/FOGProject/fogproject.git`
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.05.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m5.05.PNG)
 * Install FOG
   * Disable SELinux
     * Edit `/etc/selinux/config`
@@ -46,7 +46,7 @@
     * `# ./fogproject/bin/installfog.sh`
   * Choose install options based off of the following summary screen. Note the Options lines at the end. 
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.06.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m5.06.PNG)
   * Let the installer run.
   * Enter a root password.
 * Setup FOG Permissions
@@ -57,12 +57,12 @@ chmod g+w images/
 ```
   * Add the following services to your firewall: ftp, https, mountd, mysql, nfs, proxy-dhcp, rpc-bind, tftp.
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.07.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m5.07.PNG)
 ### Fog Web Config
 * Browse to `https://10.0.17.5/fog/managment\
   * Select "Install/Upgrade Now"
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m5.08.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m5.08.PNG)
   * Once done, Press Enter back in Fog VM.
   * Wait for the installer to finish. 
 * Log into the Fog web interface using the provided username and password

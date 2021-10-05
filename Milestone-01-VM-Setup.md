@@ -28,7 +28,7 @@ save
 ```
   * The `show system host-name` command should yield: 
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.13.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m1.13.PNG)
 * Configure the network interfaces using the following commands: 
 ```
 set interfaces ethernet INTER address ADDRESS`
@@ -39,7 +39,7 @@ set interfaces INTER description ""
   * Commit and save.
   * The `show interfaces` command should yield:
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.09.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m1.09.PNG)
 * Set default gateway. 
 ```
 set protocols static route 0.0.0.0/0 next-hop 192.168.3.250
@@ -49,7 +49,7 @@ save
 ```
   * The `show protocols` command should yield:
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.10.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m1.10.PNG)
 * Configure DNS Forwarding for 480-WAN
 ```
 set service dns forwarding listen-address 10.0.17.2
@@ -60,7 +60,7 @@ save
 ```
   * The `show service` command should yield:
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.11.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m1.11.PNG)
 * Configure NAT Forwarding
 ```
 set nat source rule 10 source address 10.0.17.0/24
@@ -71,7 +71,7 @@ save
 ```
   * The `show nat` command should yield:
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.12.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m1.12.PNG)
 
 ## Configure XUbuntu VM 09/02/2021
 * Under the Virtual Machines tab, create a new VM. 
@@ -97,14 +97,14 @@ sudo ./ubuntu-sealer.sh
 * Create a new names user. 
   * Use the User creation tool and create a new user part of the admin group.
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.14.PNG) 
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m1.14.PNG) 
   * Log out of champuser and log in as new admin user.  Remove the champuser. 
 * Networking
   * Set a static IP on the VM, and set the gateway
   * In the taskbar, select the Network button, and select "Edit Connections"
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.15.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m1.15.PNG)
   * Edit the settings to match the screenshot below. 
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m1.16.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m1.16.PNG)
 

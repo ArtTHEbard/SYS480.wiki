@@ -13,7 +13,7 @@
 * In CLI, navigate to `/media/sj/VMware VCSA/vcsa-ui-installer/lib64` and run the `installer` file. 
 * This will open the Vcenter installer.
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m3.02.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m3.02.PNG)
 ### VCenter installer
 * Select `Install` and accept the terms.
 * For ESXI Host, input the super hostname, or IP, assigned to you. 
@@ -31,7 +31,7 @@
   * DNS: 10.0.17.4
 * Confirm and Finish
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m3.03.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m3.03.PNG)
 
 ### vCenter Deployment
 * Continue, Next
@@ -49,10 +49,10 @@
 
 * Create a new datacenter. Call it sjohnson.local
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m3.05.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m3.05.PNG)
 * Create new Host.
   * Enter root account details for the esxi
   * Accept defaults and create. 
 * All of our VMs now should be visible. 
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m3.06.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m3.06.PNG)

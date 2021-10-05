@@ -9,7 +9,7 @@ Get-Module VMWare.PowerCLI -ListAvailable
 ```
 * The last command should output the installed packet. 
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m4.08.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m4.08.PNG)
 * Run the following command to bypass the CA requirement: `Set-PowerCLIConfiguration -InvalidCertificateAction Ignore`
 
 ### Connect VCenter
@@ -17,17 +17,17 @@ Get-Module VMWare.PowerCLI -ListAvailable
 Connect-VIServer -Server vcenter.sjohnson.local 
 Enter Admin Account and Password
 ```
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m4.09.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m4.09.PNG)
 * From here, the VCenter CLI is accessible from XUbuntu.
   * Show VMs: `Get-VM`
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m4.10.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m4.10.PNG)
 ## Linked Clones
 ### Create a Base VM folder
 * In the VM/Template tab, create a new VM/Template folder called "Base VMs"
 * Drag the CentOS VM into it. 
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m4.11.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m4.11.PNG)
 ### Create Fog Service
 * The following commands are used in PowerCLi to create the FOG service:
 * Establish Variables:
@@ -49,4 +49,4 @@ Power on: $newvm | Start-VM
 ```
 * The Activity Log should show the creation and configuration of the FOG machine:
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/m4.12.PNG)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m4.12.PNG)

@@ -11,3 +11,9 @@
   * Under the extensions Menu, search and install powershell. 
   * When A new file is created, select "Select Language", and choose Powershell. 
 ### Clone VM Powershell script. 
+* The file I created can be found [here.](https://github.com/ArtTHEbard/SYS480/blob/main/code/VM_Script.ps1)
+* In order to write this script, I had to teach myself the following:
+  * Passing variables into and out from functions.
+  * Writing functions in Powershell.
+  * Powershell logic statements.
+  * Writing concise functions.

@@ -26,7 +26,7 @@ $newvm = New-VM -Name "xubuntu-20.04-base -VM $linkedvm -VMHost $vmhost -Datasto
   * `$linkedvm | Remove-VM`
 
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m5.09.PNG)
-### Create New Linked Clone
+### Create New Capture Target
 * Use commands found [here](https://github.com/ArtTHEbard/SYS480/wiki/Milestone-04:-PowerCLI-&-Linked-Clones-(09-23-2021)#linked-clones) to create a Linked clone of the new xubuntu-base image. PUT IT ON YOUR 480 WAN NETWORK. 
 * Once the capture target is created, Edit Settings -> Vm Options
   * Under Boot options, ensure BIOS is selected, and check Force BIOS Setup.

@@ -59,3 +59,4 @@
 ### Catchfalls
 * For some reason, the FQDN for super9 did not work, but the IP did. 
   * SOLUTION: In DC1 DNS, under forwarders, ensure that the Champlain DNS is higher priority that Google DNS.
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m3.catch.PNG)

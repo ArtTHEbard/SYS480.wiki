@@ -56,3 +56,6 @@ Proof showing Image deployment:
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m5.proof.PNG)
 
 [Proof Video](https://drive.google.com/file/d/11yufNiVl4ekfT2oA6kjhKZHIUmckjhys/view?usp=sharing)
+
+# Milestone 6
+[Video](https://drive.google.com/file/d/1N0PQn2TLwi_gKBIPMrysvWZ7sl0ULVgb/view?usp=sharing)

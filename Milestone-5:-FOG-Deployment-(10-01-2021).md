@@ -78,3 +78,7 @@ $newvm = New-VM -Name "xubuntu-20.04-base -VM $linkedvm -VMHost $vmhost -Datasto
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m5.proof.PNG)
 * Boot the new device. 
 * The configured Image will now be deployed. 
+## Catchfalls
+* When capturing my xubuntu box in Fog, I ran into the following error:
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m5.error2.PNG)
+* The solution to this error was to create a new Linked Clone from the xubuntu Base snapshot, create a new full clone from that Linked Clone, and capture the new Full Clone. 

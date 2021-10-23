@@ -49,5 +49,6 @@ ansible-playbook -i inventories/vyos1.txt --user vyos --ask-pass vyos-config.yml
 ### Powershell
 * My biggest Powershell roadblocks were spelling errors, which I ironed out eventually, and improper use of the "-eq" vs "=" language in Powershell. This was a big holdup while I was figuring out how to load default values, but it eventually worked. 
 ### Ansible
+* Spelling and spacing is key in Ansible. I needed to make several edits to correct mistakes in the .yml file before the playbook would work. 
 ### Other
 * I was having an issue when the Vyos linked clone would be coming online with DHCP not enabled and the wrong interfaces. 

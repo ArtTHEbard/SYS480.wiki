@@ -59,3 +59,6 @@ Proof showing Image deployment:
 
 # Milestone 6
 [Video](https://drive.google.com/file/d/1N0PQn2TLwi_gKBIPMrysvWZ7sl0ULVgb/view?usp=sharing)
+
+# Milestone 7
+[Video](https://drive.google.com/file/d/1OzxAHargbTx29W3xUeiY7pX3csf79_bN/view?usp=sharing)

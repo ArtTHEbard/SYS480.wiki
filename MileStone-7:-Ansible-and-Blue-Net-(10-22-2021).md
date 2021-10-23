@@ -51,4 +51,7 @@ ansible-playbook -i inventories/vyos1.txt --user vyos --ask-pass vyos-config.yml
 ### Ansible
 * Spelling and spacing is key in Ansible. I needed to make several edits to correct mistakes in the .yml file before the playbook would work. 
 ### Other
-* I was having an issue when the Vyos linked clone would be coming online with DHCP not enabled and the wrong interfaces. 
+* I was having an issue when the Vyos linked clone would be coming online with DHCP not enabled and the wrong interfaces. Solved by creating a new base image and using the command:
+```
+delete interfaces ethernet eth0 hw-id
+```

@@ -34,6 +34,16 @@ getIP -name "Blue9-FW"
 ```
 sudo apt install ansible sshpass python3-paramiko
 ```
+### Ping
+Using my ansible config files and vyos target found [here](https://github.com/ArtTHEbard/SYS480/tree/main/ansible), I used the following commands to use ansible. 
+```
+ ansible vyos -m ping -i blue1-fw/vyos1.txt --user vyos --ask-pass
+```
+### Configure Ansible
+My playbook and config files can be found [here](https://github.com/ArtTHEbard/SYS480/tree/main/ansible).   The command I used to run the playbook was:
+```
+ansible-playbook -i inventories/vyos1.txt --user vyos --ask-pass vyos-config.yml
+```
 ###
 ## Roadblocks
 ### Powershell

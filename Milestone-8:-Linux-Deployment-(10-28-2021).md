@@ -25,7 +25,7 @@
 ## Ubuntu Deployment
 ### Base Configuration
 * My first step was to create an Ubuntu Base Image.
-* Using the new ISO I grabbed for the Ubuntu Live Server, I created the new vm using these [parameters]().
+* Using the new ISO I grabbed for the Ubuntu Live Server, I created the new vm using these [parameters](https://github.com/ArtTHEbard/SYS480/wiki/Inventory#ubuntuls-base).
   * I configured a deployer user with the same password as my other Linux boxes. 
     * I used the defaults for the install, and chose to install the OpenSSH server. 
   * I ran the baseline script, found [here](https://raw.githubusercontent.com/gmcyber/480share/master/ubuntu-server-sealer.sh), to sysprep the box for cloning. 

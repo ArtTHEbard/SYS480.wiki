@@ -74,4 +74,5 @@ Proof showing Image deployment:
 * Test SSH
 * Re-run GetIP commands
 * Journal Walkthrough
+
 [Video](https://drive.google.com/file/d/1wDAHXHWSEDLxudvEYJE1iFHBQofen_cT/view?usp=sharing)

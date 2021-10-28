@@ -62,3 +62,14 @@ Proof showing Image deployment:
 
 # Milestone 7
 [Video](https://drive.google.com/file/d/1OzxAHargbTx29W3xUeiY7pX3csf79_bN/view?usp=sharing)
+
+# Milestone 8
+### Proof Plan
+* Show Static route and DHCP info
+* Deploy CentOS
+* Deploy Ubuntu
+* Run GetIP commands
+* Run Ansible Playbooks
+* Test SSH
+* Re-run GetIP commands
+* Journal Walkthrough

@@ -69,6 +69,7 @@ Proof showing Image deployment:
 * Deploy CentOS
 * Deploy Ubuntu
 * Run GetIP commands
+* Show DHCP Leases
 * Run Ansible Playbooks
 * Test SSH
 * Re-run GetIP commands

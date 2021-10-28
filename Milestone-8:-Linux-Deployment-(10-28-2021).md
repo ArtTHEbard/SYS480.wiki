@@ -8,7 +8,8 @@
 * Install DHCP server
   * Created a new Ansible inventory file, found [here](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/inventories/vyos2.yaml).
   * Created a new ansible playbook, found [here](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/vyos-blue.yml).
-
+  * I verified the existence of the new DHCP service by running the following on Blue9-FW:
+    * `show service`
 
 
 ## Reflections

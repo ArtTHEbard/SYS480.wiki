@@ -11,6 +11,25 @@
   * I verified the existence of the new DHCP service by running the following on Blue9-FW:
     * `show service`
 
+## CentOS Deployment
+### Linked Clones
+* Using my 480utils script, I deployed 3 Linked CentOS7 closes using my CentOS base image. THis was created using my default values, except they were assigned to the Blue9-LAN network. 
+* I ensures their connection to the DHCP server by checking the DHCP leases in Blue9-FW
+  * `show dhcp server leases`
+### Ansible Configuration
+* I created a Ansible inventory file for Linux systems, found [here](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/inventories/linux.yaml).
+  * In order to allow for password-less ssh, I needed to generate a ssh keypair using the following command:
+    * `ssh-keygen -t rsa -C "480`
+* I created an Ansible playbook, found [here](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/centos-config.yml).
+* I created a Jinja template (.j2 file) to rewrite the network file on my Centos devices. This is found [here](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/files/ifcfg.j2).
+## Ubuntu Deployment
+### Base Configuration
+* My first step was to create an Ubuntu Base Image.
+* Using the new ISO I grabbed for the Ubuntu Live Server, I created the new vm using these [parameters].
+  * I configured a deployer user with the same password as my other Linux boxes. 
+    * I used the defaults for the install, and chose to install the OpenSSH server. 
+  * I ran the baseline script, found [here](https://raw.githubusercontent.com/gmcyber/480share/master/ubuntu-server-sealer.sh), to sysprep the box for cloning. 
+### Ansible Configuration
 
 ## Reflections
 ### Ansible

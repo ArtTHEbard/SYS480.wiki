@@ -12,3 +12,5 @@
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/configs/cent-deploy-config.PNG)
 # xubuntu-deploy
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/configs/m5.17.PNG)
+# ubuntuls-base
+![](https://github.com/ArtTHEbard/SYS480/blob/main/configs/ubuntu-base)

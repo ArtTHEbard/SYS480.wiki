@@ -25,7 +25,7 @@
 ## Ubuntu Deployment
 ### Base Configuration
 * My first step was to create an Ubuntu Base Image.
-* Using the new ISO I grabbed for the Ubuntu Live Server, I created the new vm using these [parameters].
+* Using the new ISO I grabbed for the Ubuntu Live Server, I created the new vm using these [parameters]().
   * I configured a deployer user with the same password as my other Linux boxes. 
     * I used the defaults for the install, and chose to install the OpenSSH server. 
   * I ran the baseline script, found [here](https://raw.githubusercontent.com/gmcyber/480share/master/ubuntu-server-sealer.sh), to sysprep the box for cloning. 
@@ -33,7 +33,7 @@
     * `./script.sh`
 ### Ansible Configuration
 * I made an addition to my linux.yaml file to include my Ubuntu hosts. 
-* I used my centos playbook as a reference, and wrote the Ubuntu Playbook found [here](). 
+* I used my centos playbook as a reference, and wrote the Ubuntu Playbook found [here](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/ubuntu-config.yml). 
   * I had to change the file paths and network file format. 
 ## Reflections
 ### Ansible

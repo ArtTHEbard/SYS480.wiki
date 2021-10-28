@@ -32,7 +32,9 @@
     * `chmod +x script.sh`
     * `./script.sh`
 ### Ansible Configuration
-
+* I made an addition to my linux.yaml file to include my Ubuntu hosts. 
+* I used my centos playbook as a reference, and wrote the Ubuntu Playbook found [here](). 
+  * I had to change the file paths and network file format. 
 ## Reflections
 ### Ansible
 * Once again, Ansible spelling errors kicked out my knees multiple times this project. Pouring over config files and really thinking before I type saved me from future hardships. 

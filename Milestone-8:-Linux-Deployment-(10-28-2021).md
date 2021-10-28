@@ -29,6 +29,8 @@
   * I configured a deployer user with the same password as my other Linux boxes. 
     * I used the defaults for the install, and chose to install the OpenSSH server. 
   * I ran the baseline script, found [here](https://raw.githubusercontent.com/gmcyber/480share/master/ubuntu-server-sealer.sh), to sysprep the box for cloning. 
+    * `chmod +x script.sh`
+    * `./script.sh`
 ### Ansible Configuration
 
 ## Reflections

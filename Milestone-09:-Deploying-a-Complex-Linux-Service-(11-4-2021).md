@@ -29,6 +29,7 @@ The variables are decrypted in the playbook and placed on the device.
 ## Files
 ### Ansible Files
 > [Inventory File](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/inventories/word.yaml)
+
 > [Playbook](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/Playbooks/wordpress.yml)
 ### Docker Files
 > [Docker Compose File](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/files/wordpress.yml) 

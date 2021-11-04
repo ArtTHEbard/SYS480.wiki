@@ -6,7 +6,9 @@
 
 **3.** Pull down a prepared Docker file from my Github. 
 
-**4.** Run the Docker file to set up Wordpress. 
+**4.** Store encrypted secret values on the box to use as passwords.
+
+**5.** Run the Docker file to set up Wordpress. 
 
 ## Files
 ### Ansible Files

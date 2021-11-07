@@ -35,3 +35,4 @@ The variables are decrypted in the playbook and placed on the device.
 > [Docker Compose File](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/files/wordpress.yml) 
 
 ## Reflections
+> My main problems with this milestone was figuring out what aspects of my service deployment were natively supported by ansible, how to set up those built in function, and how to work around anything that was not built it.  In the end, I had to abandon Centos due to the difficulties getting pip to run on it, which was essential to getting docker to perform properly. 

@@ -79,3 +79,22 @@ Proof showing Image deployment:
 
 # Milestone 9
 [Video](https://drive.google.com/file/d/12uD04ipSElttX5t5thKlIKZoqoNFpXiZ/view?usp=sharing)
+
+# Milestone 10
+> Plan:
+```
+Demo should show how you got dc-blueX's MAC address
+Show ansible run results of of your vyos statistic mapping
+Show an SSH session to 10.0.5.5.
+Display ipconfig /all, ensure that you show the DHCP enabled yes line.
+Show ansible run results of windows-networking
+Show an SSH session to 10.0.5.5 and display of ipconfig /all, ensure that you show there is no longer a dhcp server configured.
+Show ansible run results of the windows-domain playbook
+SSH into dc-blueX as deployer@bluex@10.0.5.5
+run whoami, hostname and ping google.com
+Dump the OU's before running of your playbook
+Execute your playbook
+Dump the OU's showing the addition of the required OU's
+
+Walk through your playbooks, technical documentation and reflection on this milestone in your video.
+```

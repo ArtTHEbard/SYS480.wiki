@@ -9,7 +9,7 @@ wmic useraccount where “Name=’itechticsuser'” set PasswordExpires=false
 * My inventory file for Windows can be found [here](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/inventories/windows.yaml).
 * My playbook for setting VYOS DHCP leases can be found [here](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/Playbooks/vyos-utils.yml).
 * My Playbook for networking Windows can be found [here](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/Playbooks/windows-network.yml).
-* My playbook for setting up the Blue9 domain can be found [here]()https://github.com/ArtTHEbard/SYS480/blob/main/ansible/Playbooks/windows-domain.yml. 
+* My playbook for setting up the Blue9 domain can be found [here](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/Playbooks/windows-domain.yml). 
 * My playbook for creating OUs can be found [here](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/Playbooks/create_ou.yml).
 * My jinja template can be found [here](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/files/dhcp-to-static.ps1.j2).
 

@@ -18,7 +18,7 @@
   * Powershell logic statements.
   * Writing concise functions.
 
-### Catchfalls 
+## Catchfalls 
 * Chrome Remote Desktop was having some issues with logging into Xubuntu-Wan.
   * SOLUTION: I had to reinstall the software, and completely log out of Xubunutu-WAN in VSphere. After this happened, CRD worked fine. 
 * I encountered an error with the Read-Host function.

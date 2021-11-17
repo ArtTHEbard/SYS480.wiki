@@ -32,7 +32,7 @@
   * Select OK. 
   * The license will now appear in the License list. 
 
-![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/Capture.PNG)
+
 * VSphere
   * Right-click on super9.cyber.local in the Hosts menu, and Select assign License. 
   * Select new License, and enter the License key. 

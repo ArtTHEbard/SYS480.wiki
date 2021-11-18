@@ -102,6 +102,7 @@ Walk through your playbooks, technical documentation and reflection on this mile
 
 # Milestone 11
 > After modifying vyos static mappings with with ansible, show ipconfig /all on fs01  showing the DHCP server of 10.0.5.2 and the address of 10.0.5.6
+
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m11.2.PNG)
 
 > Show the results of your getIP 480Utils function after starting the fs-blue1.

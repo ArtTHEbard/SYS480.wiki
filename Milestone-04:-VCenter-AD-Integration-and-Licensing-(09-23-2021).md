@@ -40,3 +40,6 @@
   * The license will now appear in the License list. 
 
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m4.05.PNG)
+
+## Catchfalls
+> This Milestone with really smoothly.  I had no issues configuring the Centos images or deploying them. Getting AD integrated and Vcenter set up also didnt give me any issues. 

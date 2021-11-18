@@ -99,3 +99,13 @@ Dump the OU's showing the addition of the required OU's
 Walk through your playbooks, technical documentation and reflection on this milestone in your video.
 ```
 [Proof](https://drive.google.com/file/d/1hjQEz27OHiIfIY8zq0P0lhhmoRIQuRFC/view?usp=sharing)
+
+# Milestone 11
+> After modifying vyos static mappings with with ansible, show ipconfig /all on fs01  showing the DHCP server of 10.0.5.2 and the address of 10.0.5.6
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m11.2.PNG)
+> Show the results of your getIP 480Utils function after starting the fs-blue1.
+> Run the windows-networking playbook that adjusts fs01 IP to static, make sure to show the successful playbook run as well as your modified inventory file.
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m11.3.PNG)
+[Inventory File](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/inventories/windows.yaml)
+> Rerun ipconfig /all on fs01
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m11.4.PNG)

@@ -21,7 +21,7 @@ ansible-galaxy collection install ansible.windows
 
 ### Workstation Config Playbook
 * My playbook can be found [here]().
-
+* This was pretty strightforward, requireing a few win_shell executions to change some registry and firewall settings. 
 
 ### Windows Software install
 * My playbook can be found here [here]().
@@ -35,3 +35,4 @@ ansible-galaxy collection install ansible.windows
 * From Ansible issues to GitHub origin commands, spelling continues to be a thorn in my side.  Progress is being made, but damn is it still annoying. 
 ### FS Domain Join
 * I kept running into an error which read "cannot join domain...the system cannot find the specified file; "reboot_required".
+  * SOLVED: I had a spelling error in my inventory file which prevented the placement of the OU variable into my playbook. A single 'r' character to rectify a spelling error fixed this issue. 

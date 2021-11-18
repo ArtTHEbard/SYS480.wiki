@@ -110,3 +110,19 @@ Walk through your playbooks, technical documentation and reflection on this mile
 
 > Rerun ipconfig /all on fs01
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m11.4.PNG)
+
+> Run the playbook, join this server to the domain and place it in the BLUEX/Computers/Servers OU, Show the successful run
+> Run Get-ADComputer on dc-blueX, showing that fs01 is joined and in the correct OU
+> SSH into fs01 using the deployer domain account, issue a hostname and whoami.
+> Show the successful cloner or utility based deployment of one of your workstations
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m11.5.png)
+> Run GetIPs to show that both systems have been started and have received an IP address from your vyos server
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m11.6.png)
+> Show the success run of you domain-joiner playbook
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m11.7.png)
+> Show the successful SSH into one of your windows 10 systems using deployer@blue1@10.0.5.XX
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m11.8.png)
+> SSH into DC1 as deployer@blueX and run a Get-ADComputer to show that workstations are indeed joined and in the correct OU.
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m11.9.png)
+> Show a successful run of windows-remote-access.yml, your playbook should allow only members of the Domain Admins Group for BlueX to login.
+> Show the successful run of your playbook and demonstrate that these software packages are installed on wks1 or 2.

@@ -14,3 +14,5 @@
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/configs/m5.17.PNG)
 # ubuntuls-base
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/ubuntu-base.png)
+#Win10 Base
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/win10base.png)

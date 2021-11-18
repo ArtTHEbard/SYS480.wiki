@@ -114,10 +114,13 @@ Walk through your playbooks, technical documentation and reflection on this mile
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m11.4.PNG)
 
 > Run the playbook, join this server to the domain and place it in the BLUEX/Computers/Servers OU, Show the successful run
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m11.13.png)
 
 > Run Get-ADComputer on dc-blueX, showing that fs01 is joined and in the correct OU
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m11.14.png)
 
 > SSH into fs01 using the deployer domain account, issue a hostname and whoami.
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m11.15.png)
 
 > Show the successful cloner or utility based deployment of one of your workstations
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m11.5.png)
@@ -135,5 +138,8 @@ Walk through your playbooks, technical documentation and reflection on this mile
 ![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m11.9.png)
 
 > Show a successful run of windows-remote-access.yml, your playbook should allow only members of the Domain Admins Group for BlueX to login.
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m11.10.png)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m11.11.png)
+![](https://github.com/ArtTHEbard/SYS480/blob/main/screens/m11.12.png)
 
 > Show the successful run of your playbook and demonstrate that these software packages are installed on wks1 or 2.

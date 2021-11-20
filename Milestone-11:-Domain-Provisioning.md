@@ -4,14 +4,15 @@
 * Use the Ansible static dhcp playbook to give the box the IP of 10.0.5.6
 * Run the ansible playbook to switch the IP from DHCP to Static
 * Confirm Static IP by SSHing into box and running ipconfig /all
+
 ### Domain Joiner Playbook (11/18/21)
-* My completed playbook can be found [here]().
+* My completed playbook can be found [here](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/Playbooks/domain-join.yml).
 * I needed to install the ansible.windows collection, using the following command. 
 ```
 ansible-galaxy collection install ansible.windows
 ```
 
-### WKS Deployment ()
+### WKS Deployment (11/18/21)
 * I created a Windows workstation base image:
   * All updates completed
   * VMWare Tools Installed
@@ -19,13 +20,13 @@ ansible-galaxy collection install ansible.windows
   * Syspreped. 
 * I ran my Domain Joiner script, which ran flawlessly on the workstations. 
 
-### Workstation Config Playbook
-* My playbook can be found [here]().
+### Workstation Config Playbook (11/18/21)
+* My playbook can be found [here](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/Playbooks/windows-remote-access.yml).
 * This was pretty strightforward, requireing a few win_shell executions to change some registry and firewall settings. 
 
-### Windows Software install
-* My playbook can be found here [here]().
-
+### Windows Software install (11/20/21)
+* My playbook can be found here [here](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/Playbooks/win-software.yml).
+* I added a gitingnore file to not store .msi files on my GitHub. 
 
 
 ## Catchfalls

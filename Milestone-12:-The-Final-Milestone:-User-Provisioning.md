@@ -9,17 +9,17 @@ sudo atp install ansible
 ```
 ### Inventory File
 * Due to my playbook utilizing localhost functions, I needed to move the ansible shell variable from the all section to the server and workstation sections in my windows.yaml file.
-* I also added some domain specific variables to my windows.yaml file. Those changes can be viewed [here]().
+* I also added some domain specific variables to my windows.yaml file. Those changes can be viewed [here](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/inventories/windows.yaml).
 
 ## User provisioning 
 ### Creating the required files
-* I wrote my .ps1 file to parse my data set and creat an accounts.csv and a groups.txt files.  That code can be found [here]().
+* I wrote my .ps1 file to parse my data set and creat an accounts.csv and a groups.txt files.  That code can be found [here](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/files/passwords.ps1).
 
 ### Creating AD Users and Groups. 
-* I wrote a playbook to parse the CSV files in loops in order to create new AD users and Groups, as well as add a new domain admin. That code can be found [here]().
+* I wrote a playbook to parse the CSV files in loops in order to create new AD users and Groups, as well as add a new domain admin. That code can be found [here](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/Playbooks/user_creation.yml).
 
 ### Creating SMB shares
-* Created a playbook to install File Services, create file structures, and assign group specific SMB shares to those folder. That playbook can be found here[]().
+* Created a playbook to install File Services, create file structures, and assign group specific SMB shares to those folder. That playbook can be found here[](https://github.com/ArtTHEbard/SYS480/blob/main/ansible/Playbooks/Create_FileShares.yml).
 ## Catchfalls
 ### Ansible
 * My biggest issues continues to be spelling errors and inconsistencies in my ansible playbooks and inventories. Thankfully very small fixes. That was about it for this milestone. Very smooth going overall. 

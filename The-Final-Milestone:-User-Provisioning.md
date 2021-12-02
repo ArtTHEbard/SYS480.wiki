@@ -19,7 +19,7 @@ sudo atp install ansible
 * I wrote a playbook to parse the CSV files in loops in order to create new AD users and Groups, as well as add a new domain admin. That code can be found [here]().
 
 ### Creating SMB shares
-
+* Created a playbook to install File Services, create file structures, and assign group specific SMB shares to those folder. That playbook can be found here[]().
 ## Catchfalls
 ### Ansible
 * My biggest issues continues to be spelling errors and inconsistencies in my ansible playbooks and inventories. Thankfully very small fixes. That was about it for this milestone. Very smooth going overall. 

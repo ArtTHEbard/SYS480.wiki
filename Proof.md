@@ -146,3 +146,6 @@ Walk through your playbooks, technical documentation and reflection on this mile
 > Show the successful run of your playbook and demonstrate that these software packages are installed on wks1 or 2.
 
 [Proof Video](https://drive.google.com/file/d/1HN2iBRbO005vQU_6Ywd3ZXfmBYvVKwAr/view?usp=sharing)
+
+# Milestone 12
+[Video](https://drive.google.com/file/d/13xf8eD7kbuOV27-oSGhBurRBaHdqL_Jo/view?usp=sharing)
